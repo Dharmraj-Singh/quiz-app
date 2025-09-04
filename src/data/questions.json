@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q1",
+    "question": "What does CSS stand for?",
+    "options": ["Cascading Style Sheets", "Computer Style Sheets", "Creative Style System", "Colorful Style Sheets"],
+    "correctAnswer": "Cascading Style Sheets",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q2",
+    "question": "Which language runs in a web browser?",
+    "options": ["Java", "C", "Python", "JavaScript"],
+    "correctAnswer": "JavaScript",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q3",
+    "question": "Which company developed the React library?",
+    "options": ["Google", "Facebook", "Microsoft", "Twitter"],
+    "correctAnswer": "Facebook",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q4",
+    "question": "In HTML, which tag is used for a line break?",
+    "options": ["<br>", "<lb>", "<break>", "<ln>"],
+    "correctAnswer": "<br>",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q5",
+    "question": "Which symbol is used for comments in JavaScript?",
+    "options": ["//", "<!-- -->", "#", "/* */"],
+    "correctAnswer": "//",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q6",
+    "question": "Which CSS property controls the text size?",
+    "options": ["font-style", "text-size", "font-size", "text-style"],
+    "correctAnswer": "font-size",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q7",
+    "question": "Which HTML attribute specifies an alternate text for an image, if the image cannot be displayed?",
+    "options": ["alt", "title", "src", "longdesc"],
+    "correctAnswer": "alt",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q8",
+    "question": "Which method can be used to round a number to the nearest integer in JavaScript?",
+    "options": ["Math.round()", "round()", "Math.rnd()", "Math.integer()"],
+    "correctAnswer": "Math.round()",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q9",
+    "question": "Which HTML element is used to define the title of a document?",
+    "options": ["<meta>", "<title>", "<head>", "<header>"],
+    "correctAnswer": "<title>",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q10",
+    "question": "Which attribute is used to provide a unique identifier to an HTML element?",
+    "options": ["class", "key", "id", "name"],
+    "correctAnswer": "id",
+    "difficulty": "easy"
+  }
+]
